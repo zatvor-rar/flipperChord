@@ -1,0 +1,10 @@
+App(
+    appid="chord_seq",
+    name="Chord Seq",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="chord_seq_app",
+    stack_size=4 * 1024,
+    fap_category="Music",
+    fap_version="1.0",
+    fap_icon="icon.png",
+)
